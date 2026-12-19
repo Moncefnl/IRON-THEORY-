@@ -1,0 +1,6 @@
+{
+  "name": "IRON THEORY — Architectural Apparel Storefront",
+  "description": "Minimalist high-contrast brutalist editorial e-commerce storefront featuring technical outerwear, footwear, and architectural tailoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
